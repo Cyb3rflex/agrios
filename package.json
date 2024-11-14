@@ -5,6 +5,6 @@
   "scripts": {
     "client": "npm run dev --prefix client",
     "server": "node server/index.js",
-    "dev": "concurrently \"npm run server\" \"npm run client\""
+    "dev": "node init && concurrently \"npm run server\" \"npm run client\""
   }
 }
